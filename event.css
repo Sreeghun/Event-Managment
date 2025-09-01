@@ -1,0 +1,89 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.out1{
+    border: solid;
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+    background-image: url(event.jpg);
+    background-size: 1590px 370px;
+    background-repeat: no-repeat;
+    position: fixed;
+    margin-top: 00px;
+}
+#in1{
+    border: solid 1px transparent;
+    height: 300px;
+}
+#in3{
+    border: solid 1px transparent;
+    height: 300px;
+    width: 590px;
+}
+#in2 ul{
+    font-size: 100px;
+    font-family: cursive;
+    color: black;
+    display: flex;
+    text-align: left;
+}
+#in3 ul{
+    margin-top: 200px;
+    list-style: none;
+}
+#in3 ul li{
+    border: solid 1px ;
+    height: 90px;
+    width: 70px;
+    float: left;
+    text-align: center;
+    line-height: 100px;
+    background-color: black;
+    
+}
+#in3 ul li a{
+    font-size: 14px;
+    text-decoration: none;
+    font-weight: bold;
+    color: whitesmoke;
+    background-color: transparent;
+}
+#in3 ul li:hover{
+    text-decoration-color: blueviolet;
+    background-color: aqua;
+}
+.out2{
+    background-image: url(lights.jpg);
+    border: solid;
+    width: 300px;
+    height: 630px;
+    margin-top: 300px;
+    position: fixed;
+}
+#in4{
+    border: solid 1px;
+    text-align: center;
+}
+#in4 ul li{
+    border: solid 1px;
+    height: 60px;
+    width: 300px;
+    float: left;
+    text-align: center;
+    line-height: 80px;
+    border-bottom-right-radius: 90px;
+    border-top-right-radius: 90px;
+}
+#in4 ul li a{
+    font-size: 24px;
+    text-decoration: none;
+    font-weight: bold;
+    color: paleturquoise;
+    text-align: center;
+}
+#in4 ul li:hover{
+    
+    background-color: beige;
+}
